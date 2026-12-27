@@ -10,7 +10,7 @@ What this repository is and how it is laid out: [README.md](README.md).
 ## Commands
 
 <!-- commands: platform-ci-workflows scripts/repo_standard.py -->
-Python ${{ matrix.python-version }}:
+Python 3.13:
 
 ```bash
 uv sync --locked --all-extras  # install
