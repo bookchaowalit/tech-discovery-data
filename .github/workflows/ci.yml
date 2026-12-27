@@ -21,7 +21,7 @@ jobs:
       matrix:
         # Lowest supported (requires-python) and a current release.
         python-version: ["3.11", "3.13"]
-    uses: bookchaowalit/platform-ci-workflows/.github/workflows/ci-python.yml@87dc5e1c7e0416886a6371d5a101bb2ccba38edd # v1.1.1
+    uses: bookchaowalit/platform-ci-workflows/.github/workflows/ci-python.yml@5c296707d9640b8610bf9c3bb8b0068132bdc4ef # v1.8.2
     with:
       python-version: ${{ matrix.python-version }}
       # Installs from uv.lock (uv sync --frozen --all-extras): [lake] brings the pinned
@@ -35,4 +35,4 @@ jobs:
         python -m pytest -q -rs --cov --cov-report=
 
   security:
-    uses: bookchaowalit/platform-ci-workflows/.github/workflows/security.yml@493a7f5c322219e61245cf17f1fa34de2c35a22b # v1.6.6
+    uses: bookchaowalit/platform-ci-workflows/.github/workflows/security.yml@5c296707d9640b8610bf9c3bb8b0068132bdc4ef # v1.8.2
